@@ -14,8 +14,8 @@
       "specialty": "The real South African product is orderable there, usually via a specialty importer -- an everyday supermarket alternative is also given for anyone who'd rather not order in.",
       "everyday": "An ordinary South African supermarket brand with no import route researched -- only a normal local-shelf equivalent is given."
     },
-    "note": "Built 2026-08-28 from the 7 live Cape Table recipes. United Kingdom was the initial pilot; United States, Australia, New Zealand and Germany were added the same day, each researched separately. Reviewed by Koot before being wired into the app. South Africa itself needs no entries -- every ingredient is already native there.",
-    "updated": "2026-08-28"
+    "note": "Built 2026-08-28 from the 7 live Cape Table recipes. United Kingdom was the initial pilot; United States, Australia, New Zealand and Germany were added the same day, each researched separately. Reviewed by Koot before being wired into the app. South Africa itself needs no entries -- every ingredient is already native there. 2026-12-02: added Delvento Bronze Die Spaghetti and Serena Italian Whole Peeled Tomatoes for Gammon & Basil Spaghetti (everyday equivalents, not yet reviewed by Koot).",
+    "updated": "2026-12-02"
   },
   "Maggi Lazenby Worcester Sauce": {
     "uk": {
@@ -1181,6 +1181,50 @@
     "de": {
       "status": "everyday",
       "note": "For a smoker/BBQ: wood chips (Räucherchips) are widely sold at OBI, Hornbach and Amazon.de (e.g. Weber or Mr. BBQ brand). For the stovetop method: German long-grain rice, brauner Zucker (brown sugar, any brand), and a black tea such as Meßmer, a mainstream German brand."
+    }
+  },
+  "Delvento Bronze Die Spaghetti": {
+    "uk": {
+      "status": "everyday",
+      "note": "Any bronze-die spaghetti -- Rummo, De Cecco, or a supermarket premium line such as Sainsbury's Taste the Difference. Check the pack says bronze die (trafilata al bronzo)."
+    },
+    "us": {
+      "status": "everyday",
+      "note": "Any bronze-cut spaghetti, e.g. De Cecco, Rummo or Barilla Al Bronzo. Avoid shiny, smooth spaghetti for this method."
+    },
+    "au": {
+      "status": "everyday",
+      "note": "Any bronze-die spaghetti, e.g. De Cecco, Rummo or Barilla Al Bronzo."
+    },
+    "nz": {
+      "status": "everyday",
+      "note": "Any bronze-die spaghetti, e.g. De Cecco, Rummo or Barilla Al Bronzo."
+    },
+    "de": {
+      "status": "everyday",
+      "note": "Any bronze-die spaghetti (Bronze gezogen / trafilata al bronzo), e.g. De Cecco, Rummo or Barilla Al Bronzo."
+    }
+  },
+  "Serena Italian Whole Peeled Tomatoes": {
+    "uk": {
+      "status": "everyday",
+      "note": "Any tinned Italian whole peeled plum tomatoes, e.g. Mutti, Napolina or Cirio."
+    },
+    "us": {
+      "status": "everyday",
+      "note": "Any canned Italian whole peeled tomatoes, e.g. Mutti, Cento or Cirio. Two 14 oz cans is close to the 800 g needed."
+    },
+    "au": {
+      "status": "everyday",
+      "note": "Any tinned Italian whole peeled tomatoes, e.g. Mutti or a Coles/Woolworths Italian own-brand."
+    },
+    "nz": {
+      "status": "everyday",
+      "note": "Any tinned whole peeled tomatoes, e.g. Mutti or Wattie's."
+    },
+    "de": {
+      "status": "everyday",
+      "note": "Any tinned Italian whole peeled tomatoes (geschälte Tomaten), e.g. Mutti, Cirio or a supermarket own-brand."
     }
   }
 }

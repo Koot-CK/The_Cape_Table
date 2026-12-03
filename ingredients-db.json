@@ -14,8 +14,8 @@
       "specialty": "The real South African product is orderable there, usually via a specialty importer -- an everyday supermarket alternative is also given for anyone who'd rather not order in.",
       "everyday": "An ordinary South African supermarket brand with no import route researched -- only a normal local-shelf equivalent is given."
     },
-    "note": "Built 2026-08-28 from the 7 live Cape Table recipes. United Kingdom was the initial pilot; United States, Australia, New Zealand and Germany were added the same day, each researched separately. Reviewed by Koot before being wired into the app. South Africa itself needs no entries -- every ingredient is already native there. 2026-12-02: added Delvento Bronze Die Spaghetti and Serena Italian Whole Peeled Tomatoes for Gammon & Basil Spaghetti (everyday equivalents, not yet reviewed by Koot).",
-    "updated": "2026-12-02"
+    "note": "Built 2026-08-28 from the 7 live Cape Table recipes. United Kingdom was the initial pilot; United States, Australia, New Zealand and Germany were added the same day, each researched separately. Reviewed by Koot before being wired into the app. South Africa itself needs no entries -- every ingredient is already native there. 2026-12-02: added Delvento Bronze Die Spaghetti and Serena Italian Whole Peeled Tomatoes for Gammon & Basil Spaghetti (everyday equivalents, not yet reviewed by Koot). 2026-12-03: added 14 entries for the Namibian Trifle (Sauerkirschen, Swiss rolls, Boudoir, gelatine, icing sugar, sprinkle nuts, pecans, both Lindt bars, cranberry juice, Baileys, milk, cream, eggs); everyday equivalents from general knowledge, not yet reviewed by Koot. Plain fresh produce (limes, orange, cherries), the vanilla pod and ice need no entry.",
+    "updated": "2026-12-03"
   },
   "Maggi Lazenby Worcester Sauce": {
     "uk": {
@@ -1225,6 +1225,314 @@
     "de": {
       "status": "everyday",
       "note": "Any tinned Italian whole peeled tomatoes (geschälte Tomaten), e.g. Mutti, Cirio or a supermarket own-brand."
+    }
+  },
+  "Sauerkirschen (pitted sour cherries in syrup)": {
+    "uk": {
+      "status": "everyday",
+      "note": "Jarred pitted morello (sour) cherries in light syrup -- look at Lidl and Aldi, or the Polish/Eastern European aisle. Sweet black cherries in syrup will do at a push, but the trifle loses its sour edge."
+    },
+    "us": {
+      "status": "everyday",
+      "note": "Jarred pitted morello cherries in light syrup, e.g. Trader Joe's Dark Morello Cherries, or a European deli. Not canned pie filling -- it is thickened and too sweet."
+    },
+    "au": {
+      "status": "everyday",
+      "note": "Jarred pitted morello cherries in syrup -- check Aldi and European delis. Not canned pie filling."
+    },
+    "nz": {
+      "status": "everyday",
+      "note": "Jarred pitted morello (sour) cherries from a European deli. Sweet dark cherries in syrup will do at a push; the trifle is then less tart."
+    },
+    "de": {
+      "status": "native",
+      "note": "This is the German product: jarred Sauerkirschen or Schattenmorellen, entsteint, in every supermarket. Buy it as named."
+    }
+  },
+  "Jam Swiss rolls, raspberry or cherry jam": {
+    "uk": {
+      "status": "everyday",
+      "note": "Any raspberry jam Swiss roll -- every supermarket has one, own-brand is fine."
+    },
+    "us": {
+      "status": "everyday",
+      "note": "Look for a jelly roll with raspberry jam in a supermarket bakery. Not chocolate cream-filled snack 'Swiss rolls'. Fallback: pound cake slices spread with raspberry jam."
+    },
+    "au": {
+      "status": "everyday",
+      "note": "Jam Swiss roll or jam rollettes from the Coles or Woolworths cake aisle."
+    },
+    "nz": {
+      "status": "everyday",
+      "note": "A raspberry jam Swiss roll from the supermarket bakery or cake aisle."
+    },
+    "de": {
+      "status": "everyday",
+      "note": "Biskuitrolle with Himbeer or Erdbeer filling, in most supermarkets."
+    }
+  },
+  "Bakers Boudoir Finger Biscuits": {
+    "uk": {
+      "status": "everyday",
+      "note": "Sponge fingers (savoiardi) -- supermarket own-brand or an Italian brand in the baking aisle."
+    },
+    "us": {
+      "status": "everyday",
+      "note": "Ladyfingers (savoiardi), e.g. Vicenzi or a supermarket brand -- the crisp kind, not soft bakery ladyfingers."
+    },
+    "au": {
+      "status": "everyday",
+      "note": "Savoiardi sponge finger biscuits, in the Coles or Woolworths biscuit or Italian aisle."
+    },
+    "nz": {
+      "status": "everyday",
+      "note": "Savoiardi sponge finger biscuits, in the supermarket biscuit or Italian aisle."
+    },
+    "de": {
+      "status": "everyday",
+      "note": "Löffelbiskuits, in every supermarket."
+    }
+  },
+  "Woolworths Gelatine Powder": {
+    "uk": {
+      "status": "everyday",
+      "note": "Powdered gelatine, e.g. Dr. Oetker. Sachet sizes differ from the SA 10 g sachets, so weigh 30 g (15 g per jelly) rather than counting sachets."
+    },
+    "us": {
+      "status": "everyday",
+      "note": "Unflavored powdered gelatin, e.g. Knox. Its envelopes are about 7 g, so weigh 30 g (15 g per jelly) rather than counting envelopes."
+    },
+    "au": {
+      "status": "everyday",
+      "note": "Powdered gelatine, e.g. McKenzie's or Davis. Weigh 30 g (15 g per jelly) rather than counting sachets."
+    },
+    "nz": {
+      "status": "everyday",
+      "note": "Powdered gelatine, e.g. Davis. Weigh 30 g (15 g per jelly) rather than counting sachets."
+    },
+    "de": {
+      "status": "everyday",
+      "note": "Gemahlene Gelatine (powder), e.g. Dr. Oetker. Weigh 30 g (15 g per jelly). Not sheet gelatine unless you convert it."
+    }
+  },
+  "Icing sugar": {
+    "uk": {
+      "status": "native",
+      "note": "Icing sugar, as named."
+    },
+    "us": {
+      "status": "everyday",
+      "note": "Powdered (confectioners') sugar. It contains a little cornstarch; that is fine in whipped cream."
+    },
+    "au": {
+      "status": "native",
+      "note": "Pure icing sugar or icing sugar mixture -- either works in whipped cream."
+    },
+    "nz": {
+      "status": "native",
+      "note": "Icing sugar, as named."
+    },
+    "de": {
+      "status": "everyday",
+      "note": "Puderzucker."
+    }
+  },
+  "Sprinkle nuts": {
+    "uk": {
+      "status": "everyday",
+      "note": "South African sprinkle nuts are finely chopped roasted nuts, mostly peanuts. Use chopped roasted peanuts or chopped mixed nuts from the baking aisle."
+    },
+    "us": {
+      "status": "everyday",
+      "note": "South African sprinkle nuts are finely chopped roasted nuts, mostly peanuts. Use an ice-cream nut topping or chopped peanuts from the baking aisle."
+    },
+    "au": {
+      "status": "everyday",
+      "note": "South African sprinkle nuts are finely chopped roasted nuts, mostly peanuts. Use chopped peanuts or chopped mixed nuts from the baking aisle."
+    },
+    "nz": {
+      "status": "everyday",
+      "note": "South African sprinkle nuts are finely chopped roasted nuts, mostly peanuts. Use chopped peanuts or chopped mixed nuts from the baking aisle."
+    },
+    "de": {
+      "status": "everyday",
+      "note": "South African sprinkle nuts are finely chopped roasted nuts, mostly peanuts. Use gehackte Erdnüsse, or chop roasted peanuts yourself."
+    }
+  },
+  "Woolworths Pecan Pieces": {
+    "uk": {
+      "status": "everyday",
+      "note": "Pecan pieces, or pecan halves roughly chopped -- any supermarket baking aisle."
+    },
+    "us": {
+      "status": "native",
+      "note": "Pecan pieces, in every supermarket baking aisle."
+    },
+    "au": {
+      "status": "everyday",
+      "note": "Pecan pieces, or pecan halves roughly chopped -- Coles or Woolworths baking aisle."
+    },
+    "nz": {
+      "status": "everyday",
+      "note": "Pecan pieces, or pecan halves roughly chopped -- supermarket baking aisle."
+    },
+    "de": {
+      "status": "everyday",
+      "note": "Pekannusskerne, roughly chopped."
+    }
+  },
+  "Lindt Excellence 70% Cocoa Dark Chocolate": {
+    "uk": {
+      "status": "native",
+      "note": "Lindt Excellence 70% is on every big supermarket shelf. Buy it as named."
+    },
+    "us": {
+      "status": "native",
+      "note": "Lindt Excellence 70% is in most supermarkets. Buy it as named."
+    },
+    "au": {
+      "status": "native",
+      "note": "Lindt Excellence 70% is in Coles and Woolworths. Buy it as named."
+    },
+    "nz": {
+      "status": "native",
+      "note": "Lindt Excellence 70% is in most supermarkets. Buy it as named."
+    },
+    "de": {
+      "status": "native",
+      "note": "Lindt Excellence 70% is in every supermarket. Buy it as named."
+    }
+  },
+  "Lindt Excellence Intense Orange Dark Chocolate": {
+    "uk": {
+      "status": "native",
+      "note": "Lindt Excellence Orange Intense is widely sold. Buy it as named; any dark orange chocolate with almond pieces will also do."
+    },
+    "us": {
+      "status": "native",
+      "note": "Lindt Excellence Orange Intense is widely sold. Buy it as named; any dark orange chocolate with almond pieces will also do."
+    },
+    "au": {
+      "status": "native",
+      "note": "Lindt Excellence Orange Intense is widely sold. Buy it as named; any dark orange chocolate with almond pieces will also do."
+    },
+    "nz": {
+      "status": "native",
+      "note": "Lindt Excellence Orange Intense is widely sold. Buy it as named; any dark orange chocolate with almond pieces will also do."
+    },
+    "de": {
+      "status": "native",
+      "note": "Lindt Excellence Orange Intense is widely sold. Buy it as named; any dark orange chocolate with almond pieces will also do."
+    }
+  },
+  "Woolworths 100% Cranberry Fruit Juice Blend": {
+    "uk": {
+      "status": "everyday",
+      "note": "Any cranberry juice, e.g. Ocean Spray. A sweetened juice drink is fine; the jelly is then a touch sweeter."
+    },
+    "us": {
+      "status": "everyday",
+      "note": "Ocean Spray 100% Juice Cranberry, or any cranberry juice blend."
+    },
+    "au": {
+      "status": "everyday",
+      "note": "Any cranberry juice, e.g. Ocean Spray."
+    },
+    "nz": {
+      "status": "everyday",
+      "note": "Any cranberry juice, e.g. Ocean Spray."
+    },
+    "de": {
+      "status": "everyday",
+      "note": "Cranberrysaft or Cranberry-Nektar, e.g. Ocean Spray."
+    }
+  },
+  "Baileys Original Irish Cream": {
+    "uk": {
+      "status": "native",
+      "note": "Buy it as named."
+    },
+    "us": {
+      "status": "native",
+      "note": "Buy it as named."
+    },
+    "au": {
+      "status": "native",
+      "note": "Buy it as named."
+    },
+    "nz": {
+      "status": "native",
+      "note": "Buy it as named."
+    },
+    "de": {
+      "status": "native",
+      "note": "Buy it as named."
+    }
+  },
+  "Full-cream milk": {
+    "uk": {
+      "status": "everyday",
+      "note": "Whole milk (blue top)."
+    },
+    "us": {
+      "status": "everyday",
+      "note": "Whole milk."
+    },
+    "au": {
+      "status": "native",
+      "note": "Full cream milk, as named."
+    },
+    "nz": {
+      "status": "everyday",
+      "note": "Standard whole milk (dark blue top)."
+    },
+    "de": {
+      "status": "everyday",
+      "note": "Vollmilch, 3.5% fat."
+    }
+  },
+  "Fresh cream": {
+    "uk": {
+      "status": "everyday",
+      "note": "Whipping cream (about 35% fat) is closest. Double cream also works but whips stiffer -- don't overwhip it."
+    },
+    "us": {
+      "status": "everyday",
+      "note": "Heavy cream or heavy whipping cream (36% or more)."
+    },
+    "au": {
+      "status": "everyday",
+      "note": "Thickened cream (about 35%) whips firmest for the topping; pure cream is fine for the custard and mousse."
+    },
+    "nz": {
+      "status": "everyday",
+      "note": "Standard cream (about 35%), e.g. Anchor or Meadow Fresh."
+    },
+    "de": {
+      "status": "everyday",
+      "note": "Schlagsahne, 30-32% fat. For a firmer topping that holds overnight, add one sachet of Sahnesteif."
+    }
+  },
+  "Extra-large eggs": {
+    "uk": {
+      "status": "everyday",
+      "note": "Large eggs (63-73 g). Only the yolks are used, so medium also works."
+    },
+    "us": {
+      "status": "everyday",
+      "note": "Extra-large eggs, as named. Only the yolks are used, so large also works."
+    },
+    "au": {
+      "status": "everyday",
+      "note": "Eggs from an 800 g dozen (extra large). Only the yolks are used, so a 700 g dozen also works."
+    },
+    "nz": {
+      "status": "everyday",
+      "note": "Size 7 eggs. Only the yolks are used, so size 6 also works."
+    },
+    "de": {
+      "status": "everyday",
+      "note": "Größe L eggs. Only the yolks are used, so Größe M also works."
     }
   }
 }

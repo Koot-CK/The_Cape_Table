@@ -1,0 +1,13 @@
+🍽️ *You're invited to The Cape Table!*
+
+I've built a little recipe app with home-style South African favourites: Karoo lamb tjops, sago pudding, brownies, homemade vanilla custard and more. New recipes get added all the time.
+
+It's free, with nothing to download from an app store. Just open the link:
+👉 https://koot-ck.github.io/The_Cape_Table/
+
+*Put it on your phone like an app:*
+📱 *Android:* open in Chrome → tap ⋮ → *Add to Home screen*
+🍏 *iPhone:* open in Safari → tap Share → *Add to Home Screen*
+💻 *Mac:* open in Safari → *File → Add to Dock*
+
+The attached guide has the steps for every device. Enjoy, and tell me which recipe you try first! 😊
